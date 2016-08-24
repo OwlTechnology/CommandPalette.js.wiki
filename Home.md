@@ -24,6 +24,6 @@ Include the CommandPalette.js file in your website.
 Instantiate an instance of the CommandPalette class.
 
 ```Javascript
-var palette = new CommandPalette();   //Creates an instance of the CommandPalette for us to work with
+var palette = new CommandPalette();   //Creates an instance of the CommandPalette
 palette.init();                       //Renders the palette usable 
 ```` 
