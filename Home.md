@@ -30,10 +30,18 @@ palette.init();                       //Renders the palette usable
 
 
 ###Make it do things!
-Add some searchable commands and actions to go with them.
+Add some searchable commands and functions to go with them.
 ```Javascript
 palette.on("Hotdog", function(){
      alert("Hotdog")
 });
 palette.on("MyCommand", MyCommand);
 ```
+[Show an image of the pallet searching hotdog]
+
+Or add an object and let the methods be mapped out as sub commands
+```Javascript
+palette.on("GitHub", github);
+```
+
+[Show a screen shot of multiple github options ex" github: push"] 
