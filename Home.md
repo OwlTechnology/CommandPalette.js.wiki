@@ -25,7 +25,12 @@ Instantiate an instance of the CommandPalette class.
 
 ```Javascript
 var palette = new CommandPalette();   //Creates an instance of the CommandPalette
-palette.init();                       //Renders the palette usable 
+//Optional
+palette.config({
+     theme: "dark",         //Theme of palette
+     id: "paletteId",       //Element Id
+     class: "paletteClass" //Element Class
+});
 ```` 
 
 
