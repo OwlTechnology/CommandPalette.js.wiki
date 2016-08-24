@@ -15,3 +15,15 @@ CommandPalette.js allows you to place your own command palette in to your websit
 or
 
 ```bower install ComandPalette```
+
+###Setup
+Include the CommandPalette.js file in your website.
+
+```<script type="text/javascript" src="CommandPalette.min.js"></script>```
+
+Instantiate an instance of the CommandPalette class.
+
+```Javascript
+var palette = new CommandPalette();
+palette.init();
+```` 
