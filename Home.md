@@ -27,3 +27,13 @@ Instantiate an instance of the CommandPalette class.
 var palette = new CommandPalette();   //Creates an instance of the CommandPalette
 palette.init();                       //Renders the palette usable 
 ```` 
+
+
+###Make it do things!
+Add some searchable commands and actions to go with them.
+```Javascript
+palette.on("Hotdog", function(){
+     alert("Hotdog")
+});
+palette.on("MyCommand", MyCommand);
+```
