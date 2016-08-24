@@ -29,7 +29,7 @@ var palette = new CommandPalette();   //Creates an instance of the CommandPalett
 palette.config({
      theme: "dark",         //Theme of palette
      id: "paletteId",       //Element Id
-     class: "paletteClass" //Element Class
+     class: "paletteClass"  //Element Class
 });
 ```` 
 
