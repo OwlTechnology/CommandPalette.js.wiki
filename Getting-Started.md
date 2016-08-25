@@ -1,13 +1,4 @@
-# CommandPalette.js
-> A pure JavaScript client side implementation of Sublmine's and Atom's command palette tool.
-
-CommandPalette.js allows you to place your own command palette in to your website. CommandPalette.js is capable of custom styling, commands and hotkeys for all your power user needs. CommandPalette.js is written in pure JavaScript so it's light weight and doesn't require any dependencies. 
-
-[ IMAGE OF THE COMMAND PALETTE ] 
-
-##Getting Started
-
-###Download
+##Download
 
 >Original: <a href="#">CommandPalette.js</a><br/>
 >Minified: <a href="#">CommandPalette.min.js</a>
@@ -21,7 +12,7 @@ or
 
 ```bower install ComandPalette```
 
-###Setup
+##Setup
 Include the CommandPalette.js file in your website.<br/>
 And for better styling include CommandPalette.css in your site too!
 ```HTML
@@ -42,7 +33,7 @@ palette.config({
 ```` 
 
 
-###Make it do things!
+##Make it do things!
 Add some searchable commands and functions to go with them.
 ```Javascript
 palette.on("Hotdog", function(){
@@ -59,5 +50,5 @@ palette.on("GitHub", github);
 
 [Show a screen shot of multiple github options ex" github: push"] 
 
-###Now use it!
+##Now use it!
 Just enter your hotkey combination on your website and start typing. 
