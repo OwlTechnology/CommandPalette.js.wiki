@@ -1,4 +1,5 @@
-All configuration settings can be set as such.
+All configuration settings can be set either when you construct the `CommandPalette` object, or afterwards using the `config()` method:
+
 ```Javascript
 palette.config({
    id: "paletteId",
@@ -7,7 +8,17 @@ palette.config({
 ```
 
 Bellow is a list of all configuration names, default values and input type.
-```
-id - Set's the command element's id to any string chosen. Default is "CommandPalette"
-hotkey - Set's the hotkey to open the command palette in the format "key+key+key". Default is "cmd+shift+p"
-```
+
+---
+
+###id 
+Default: `"CommandPalette"`
+
+Sets the parent Command Palette element to the ID of the string chosen. 
+
+---
+
+###hotkey 
+Default: `"cmd-shift-p"`
+
+Sets the hotkey to open the command palette in the format `"key+key+[...]"`. The terms `cmd` and `ctrl` are interchangeable.
