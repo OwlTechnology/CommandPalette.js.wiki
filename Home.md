@@ -27,9 +27,9 @@ Instantiate an instance of the CommandPalette class.
 var palette = new CommandPalette();   //Creates an instance of the CommandPalette
 //Optional
 palette.config({
-     theme: "dark",         //Theme of palette
-     id: "paletteId",       //Element Id
-     class: "paletteClass"  //Element Class
+     id: "paletteId",       //Element Id: Default: CommandPalette
+     hotkey: "ctrl+alt+p",  //Hotkey to open palette: Default: "ctrl+shift+p"
+     hidden: false          // Hidden by default until hotkey pressed
 });
 ```` 
 
