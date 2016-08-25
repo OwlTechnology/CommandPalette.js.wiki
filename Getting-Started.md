@@ -50,3 +50,6 @@ palette.on("GitHub", github);
 ```
 
 [Show a screen shot of multiple github options ex" github: push"] 
+
+###Now use it!
+Just enter your hotkey combination on your website and start typing. 
