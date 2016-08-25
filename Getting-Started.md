@@ -12,14 +12,22 @@ CommandPalette.js allows you to place your own command palette in to your websit
 >Original: <a href="#">CommandPalette.js</a><br/>
 >Minified: <a href="#">CommandPalette.min.js</a>
 
+Optional (Recommended) 
+
+>Original: <a href="#">CommandPalette.css</a><br/>
+>Minified: <a href="#">CommandPalette.min.css</a>
+
 or
 
 ```bower install ComandPalette```
 
 ###Setup
-Include the CommandPalette.js file in your website.
-
-```<script type="text/javascript" src="CommandPalette.min.js"></script>```
+Include the CommandPalette.js file in your website.<br/>
+And for better styling include CommandPalette.css in your site too!
+```HTML
+<link href="CommandPalette.css" rel="stylesheet"> <!-- Optional -->
+<script type="text/javascript" src="CommandPalette.min.js"></script>
+```
 
 Instantiate an instance of the CommandPalette class.
 
