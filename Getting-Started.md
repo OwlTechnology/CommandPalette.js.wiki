@@ -10,7 +10,7 @@ Optional (Recommended)
 
 or
 
-```bower install ComandPalette```
+```bower install CommandPalette```
 
 ##Setup
 Include the CommandPalette.js file in your website.<br/>
@@ -48,7 +48,7 @@ Or add an object and let the methods be mapped out as sub commands
 palette.on("GitHub", github);
 ```
 
-[Show a screen shot of multiple github options ex" github: push"] 
+[Show a screenshot of multiple github options ex" github: push"] 
 
 ##Now use it!
 Just enter your hotkey combination on your website and start typing. 
