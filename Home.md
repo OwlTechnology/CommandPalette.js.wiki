@@ -5,4 +5,4 @@ CommandPalette.js allows you to place your own command palette in to your websit
 
 [ IMAGE OF THE COMMAND PALETTE ] 
 
-Check out <a href="https://github.com/OwlTechnology/CommandPalette.js/wiki/Getting-Started">Getting Started</a> to get up and running in now time!
+##Check out <a href="https://github.com/OwlTechnology/CommandPalette.js/wiki/Getting-Started">Getting Started</a> to get up and running in now time!
