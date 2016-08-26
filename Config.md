@@ -22,3 +22,10 @@ Sets the parent Command Palette element to the ID of the string chosen.
 Default: `"cmd-shift-p"`
 
 Sets the hotkey to open the command palette in the format `"key+key+[...]"`. The terms `cmd` and `ctrl` are interchangeable.
+
+---
+
+###hidden
+Default: `true`
+
+Sets whether or not the command palette is hidden by default. If it is hidden, invoking the palette through its key shortcut or the `wake()` method will also display it.
